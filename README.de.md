@@ -1,51 +1,55 @@
-![LuzMenu · Trainer und HUD](docs/brand/hero.png)
+<p align="center"><img src="docs/brand/hero.png" alt="Luz" width="100%"></p>
 
-<div align="center">
+<p align="center">[Luz](https://github.com/acuteflower/luz) · **LuzMenu** · [LuzHook](https://github.com/acuteflower/luzhook) &nbsp;·&nbsp; <a href="https://acuteflower.github.io/luzmenu/de.html">Webseite</a> &nbsp;·&nbsp; <a href="https://github.com/acuteflower/luz/releases">Herunterladen</a> &nbsp;·&nbsp; <a href="README.md">English</a></p>
 
-[Luz](https://github.com/acuteflower/luz) · **LuzMenu** · [LuzHook](https://github.com/acuteflower/luzhook)
+# Stell deine Figur und deine Fahrt ein.
 
-[Interaktive Vorschau](https://acuteflower.github.io/luzmenu/de.html) &nbsp; · &nbsp; [Releases](https://github.com/acuteflower/luzmenu/releases) &nbsp; · &nbsp; [Mitmachen](CONTRIBUTING.md) &nbsp; · &nbsp; [English](README.md)
+F2 öffnet Regler, die den Wert des Spiels neben deinem zeigen: Gesundheit, Ausdauer, Laufen, Springen, Fahndung. Schließt du es, bleibt das HUD: Tacho, Koordinaten, Bildrate, Fahndungs-Timer, angeheftete Werte.
 
-</div>
+> **1.0.0 · im Test** &nbsp; Der erste Release wird gerade im Spiel getestet. Rückmeldungen sind willkommen. Nur für den Offline-Storymodus. Nichts davon berührt das Online-Spiel.
 
-# LuzMenu · Trainer und HUD
+> Teil von [Luz](https://github.com/acuteflower/luz): dort gibt es das ganze Paket, LuzHook, Luz und LuzMenu in einem Download.
 
-Mit F2 stellst du die Spielerwerte ein und wählst deine Anzeigen. Sobald du das Menü schließt, übernimmt das HUD.
+## Ein Blick hinein
 
-> **v1.0.0 · Im Test** &nbsp; Der erste Release ist in Vorbereitung. Der Test im Spiel steht noch aus. Nur für den Offline-Storymodus.
+<table><tr><td width="25%" valign="top"><a href="docs/brand/de-player.jpg"><img src="docs/brand/de-player.jpg" alt="Spieler"></a><br><sub><b>Spieler</b><br>Regler für Gesundheit, Ausdauer und mehr; 5 heftet einen Wert an, das Spiel ändert ihn dann nicht.</sub></td><td width="25%" valign="top"><a href="docs/brand/de-hud.jpg"><img src="docs/brand/de-hud.jpg" alt="HUD"></a><br><sub><b>HUD</b><br>Sechs Anzeigen am Straßenrand, jede einzeln einschaltbar.</sub></td><td width="25%" valign="top"><a href="docs/brand/de-settings.jpg"><img src="docs/brand/de-settings.jpg" alt="HUD-Einstellungen"></a><br><sub><b>HUD-Einstellungen</b><br>Rundtacho oder Ziffern, km/h oder mph, Position und Größe.</sub></td><td width="25%" valign="top"><a href="docs/brand/de-wanted.jpg"><img src="docs/brand/de-wanted.jpg" alt="Fahndung"></a><br><sub><b>Fahndung</b><br>Setzen, begrenzen und wählen, wie schnell die Polizei dich bemerkt.</sub></td></tr></table>
 
-## Vorschau
+<sub>Vorschauen: die echten Menüs, mit ihrem eigenen Renderer über Screenshots aus dem Spiel gezeichnet.</sub>
 
-<table>
-<tr><th>Ein Tacho für jede Fahrt</th><th>Nur die Anzeigen, die du brauchst</th><th>Livewerte anpassen</th></tr>
-<tr><td width="33%"><a href="docs/brand/de-hud.png"><img alt="Ein Tacho für jede Fahrt" src="docs/brand/de-hud.png" width="100%"></a></td><td width="33%"><a href="docs/brand/de-settings.png"><img alt="Nur die Anzeigen, die du brauchst" src="docs/brand/de-settings.png" width="100%"></a></td><td width="33%"><a href="docs/brand/de-player.png"><img alt="Livewerte anpassen" src="docs/brand/de-player.png" width="100%"></a></td></tr>
-</table>
+<p align="center"><img src="docs/brand/live-hud.jpg" alt="HUD in game" width="100%"><br><sub>Echter Screenshot aus dem Spiel: Tacho und Bildrate des HUD während der Fahrt.</sub></p>
 
-_Mit Beispieldaten und eigener Grafik gerendert. Ein Klick öffnet das Bild in voller Größe._
+## Was es kann
 
-- **Ein Tacho für jede Fahrt** · Wechsle zwischen Rundtacho und kompakter Digitalanzeige. Wähle km/h oder mph, lies die Strecke ab oder blende den Tacho zu Fuß aus.
-- **Nur die Anzeigen, die du brauchst** · Kompass mit XYZ-Koordinaten, FPS-Verlauf, Fahndungsdauer, Gesundheit und Ausdauer sowie angeheftete Werte lassen sich einzeln zuschalten. Alle sechs Anzeigen sind anfangs aus.
-- **Livewerte anpassen** · Ändere Werte mit den Pfeiltasten oder gib eine Zahl ein. In passenden Zeilen kannst du den Wert mit Enter anheften oder mit Entf zurücksetzen.
+- **Zustand** · Gesundheit und ihr Maximum (50 bis 500 %), Selbstheilung (x0 bis x20), Ausdauer und wie schnell sie sinkt, alles auffüllen, sauber machen (Blut, Schmutz, Nässe).
+- **Schutz** · Unverwundbar, Hinfallen an oder aus.
+- **Bewegung** · Laufgeschwindigkeit x0,5 bis x5, Sprunghöhe x1 bis x10, Gleiten im Fall, Schwimmen x1 bis x5.
+- **Fahndung** · Fahndungsstufe, die höchste mögliche, wie schnell du gesucht wirst, wer dich ignoriert, wie sichtbar du bist.
+- **Geld** · Dein Bargeld, +250.000 $.
+- **HUD** · Tacho (rund oder Ziffern, km/h oder mph, Strecke), Gesundheit und Ausdauer, Koordinaten und Richtung, Bildrate mit Verlauf, Fahndungs-Timer, angeheftete Werte. Alle sechs sind anfangs aus; Position und Größe bestimmst du.
 
-## Schnellstart
+## Tasten
 
-LuzHook baut das gemeinsame Paket für Windows x64. Verwende alle drei Komponenten aus derselben Version. Hier findest du die HUD-Anleitung, Beispielprofile und den Issue-Tracker.
+| | |
+|---|---|
+| <kbd>F2</kbd> | LuzMenu: Trainer öffnen und schließen |
+| <kbd>7 / 9</kbd> | Im Menü: Reiter davor / danach (Nummernblock) |
+| <kbd>8 / 2</kbd> | Im Menü: hoch / runter |
+| <kbd>4 / 6</kbd> | Markierten Wert ändern (gehalten: schneller) |
+| <kbd>5</kbd> | Umschalten oder Livewert anheften |
+| <kbd>Entf</kbd> | Zurück zum Wert des Spiels |
 
-[Build-Anleitung](https://github.com/acuteflower/luzhook#building) · [Installation](https://github.com/acuteflower/luzhook#install) · [HUD presets](examples/README.md) · [Quellcode](https://github.com/acuteflower/luzhook/tree/main/luz/src/menu)
+## HUD-Vorlagen
 
-| Taste | Funktion |
-| --- | --- |
-| <kbd>F2</kbd> | LuzMenu öffnen oder schließen |
-| <kbd>7 / 9</kbd> | Reiter per Nummernblock wechseln |
-| <kbd>4 / 6</kbd> | Markierten Wert ändern |
-| <kbd>5</kbd> | Umschalten oder anheften |
+Drei fertige HUD-Zusammenstellungen in [examples](examples/README.md): Fahren, Erkunden, Minimal.
 
-## Pull Requests willkommen
+## Installieren
 
-Hilf beim HUD-Layout, verbessere die Controller-Steuerung oder zeige uns per Screenshot, wo ein Text abgeschnitten wird. [Issue erstellen](https://github.com/acuteflower/luzmenu/issues/new/choose) · [Leitfaden für Beiträge](CONTRIBUTING.md)
+LuzMenu ist im Luz-Paket: [Download und Anleitung](https://github.com/acuteflower/luz#installieren).
 
-[Kurzanleitung auf Deutsch](https://github.com/acuteflower/luzhook/blob/main/docs/quickstart-de.md)
+## Mitmachen
+
+Beiträge sind willkommen: [Leitfaden](CONTRIBUTING.md) · [Fehler melden](https://github.com/acuteflower/luzmenu/issues/new/choose). Code gehört nach [LuzHook](https://github.com/acuteflower/luzhook), dort entstehen alle drei Teile.
 
 ---
 
-[MIT](LICENSE) · [Third-party notices](https://github.com/acuteflower/luzhook/blob/main/NOTICE.md) · Unabhängiges Fanprojekt für den Offline-Storymodus. Keine Verbindung zu Rockstar Games oder Take-Two Interactive.
+<sub>[MIT](LICENSE) · [Hinweise zu Dritten](https://github.com/acuteflower/luzhook/blob/main/NOTICE.md) · Unabhängiges Fanprojekt für den Offline-Storymodus. Keine Verbindung zu Rockstar Games oder Take-Two Interactive. Die Screenshots zeigen das Spiel; Menüs, Logo und Code gehören zum Projekt.</sub>
